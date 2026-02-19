@@ -1,0 +1,57 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Kotlin
+.kotlin/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Android
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+captures/
+*.hprof
+
+# iOS
+iosApp/iosApp.xcworkspace/
+iosApp/Pods/
+iosApp/.build/
+*.xcuserdata/
+*.xcscmblueprint
+DerivedData/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.moved-aside
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Compose
+compose-resources/
+
+# Misc
+*.log
+*.tmp
+*.bak
+*.orig
